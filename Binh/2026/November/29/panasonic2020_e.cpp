@@ -2,7 +2,6 @@
 
 #include<bits/stdc++.h>
 #define int long long
-#define ii tuple<int, int, int>
 
 using namespace std;
 const int maxn = 5e5 + 5;
