@@ -9,7 +9,7 @@ const int N = 5982, CAP = 2000, BASE = 1e9;
 
 vector<int> fact[N + 1];
 vector<vector<int>> cnts0(CAP, vector<int> (10));
-int powa[9];
+int powa[9]; 
 int digs[N + 1][CAP];
 
 inline int getChar(int n, int k) {
