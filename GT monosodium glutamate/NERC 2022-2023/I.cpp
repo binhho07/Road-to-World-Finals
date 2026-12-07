@@ -2,7 +2,7 @@
 #pragma GCC optimize("Ofast")
 #include <bits/stdc++.h>
 // #define int long long
-
+ 
 using namespace std;
 
 const int N = 5982, CAP = 2000, BASE = 1e9;
