@@ -2,7 +2,7 @@
 #define int long long
 
 using namespace std;
-
+ 
 string same, closer, further;
 
 const int A = 1e6;
